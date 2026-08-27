@@ -1,11 +1,6 @@
-#streamlit==0.80.0
 streamlit
-gTTS==2.2.2
-googletrans==4.0.0rc1
-streamlit-webrtc
-numpy
 opencv-python-headless
 pytesseract
-Pillow
-
-
+gtts
+deep-translator
+numpy
