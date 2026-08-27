@@ -255,4 +255,4 @@ if st.session_state.historial:
     for i, item in enumerate(st.session_state.historial[:5]):
         with st.expander(f"{i+1}. {item['original']}"):
             st.write(item["traducido"])
-            st.audio(item["audio"], format="audio/mp3")
+            st.audio(item["audio"], format="audio/mp3") 
