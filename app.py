@@ -114,7 +114,7 @@ limpiar_archivos_viejos(7)
 # ------------------------------------------------------------------
 # Encabezado
 # ------------------------------------------------------------------
-st.title("🎙️ Reconocimiento Óptico de Caracteres")
+st.title("🎙️ Reconocimiento de texto Mari Reinoso")
 st.subheader("Convierte imágenes en texto, tradúcelo y escúchalo en voz alta")
 
 # ------------------------------------------------------------------
